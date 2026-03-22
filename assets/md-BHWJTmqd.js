@@ -1,0 +1,12 @@
+import{_ as u}from"./slidev/VClick-CLxtJjPy.js";import{_ as c}from"./slidev/CodeBlockWrapper.vue_vue_type_script_setup_true_lang-Bg5yN0Dv.js";import{o as d,b as m,w as n,g as s,d as a,m as f,aa as e,v as g,x as k,C as i}from"./modules/vue-CZL5Nq5W.js";import{I as _}from"./slidev/default-B5u3aBTe.js";import{u as v,f as y}from"./slidev/context-zdLQ8pyR.js";import"./index-B7fjZg8M.js";import"./modules/shiki-CkktAddD.js";import"./slidev/VClicks-BWnzIZAQ.js";import"./modules/unplugin-icons-DFQ_D2YA.js";const w={__name:"slides.md__slidev_45",setup(C){const{$clicksContext:t,$frontmatter:o}=v();return t.setup(),(P,l)=>{const r=c,p=u;return d(),m(_,g(k(i(y)(i(o),44))),{default:n(()=>[l[2]||(l[2]=s("h1",null,"Skills Discovery + MCP",-1)),l[3]||(l[3]=s("p",null,[s("strong",null,"The Layered Approach")],-1)),a(r,f({},{ranges:[]}),{default:n(()=>[...l[0]||(l[0]=[s("pre",{class:"shiki shiki-themes vitesse-dark vitesse-light slidev-code",style:{"--shiki-dark":"#dbd7caee","--shiki-light":"#393a34","--shiki-dark-bg":"#121212","--shiki-light-bg":"#ffffff"}},[s("code",{class:"language-text"},[s("span",{class:"line"},[s("span",null,"Layer 1: Skills Discovery (coarse-grained)")]),e(`
+`),s("span",{class:"line"},[s("span",null,'  Agent: "I need email capabilities"')]),e(`
+`),s("span",{class:"line"},[s("span",null,"  System: Loads 'gmail' skill")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  ")]),e(`
+`),s("span",{class:"line"},[s("span",null,"Layer 2: MCP Discovery (fine-grained)  ")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  Gmail skill exposes MCP server")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  Agent: [queries MCP server]")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  MCP: Returns 12 email-specific tools")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  ")]),e(`
+`),s("span",{class:"line"},[s("span",null,"Layer 3: Code Generation (efficient execution)")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  Agent: Writes Python using MCP-discovered APIs")]),e(`
+`),s("span",{class:"line"},[s("span",null,"  Executes batch operations directly")])])],-1)])]),_:1},16),a(p,null,{default:n(()=>[...l[1]||(l[1]=[s("p",null,[s("strong",null,"Result:"),e(" Best of all worlds")],-1),s("ul",null,[s("li",null,"Skills prevent tool bloat (coarse filtering)"),s("li",null,"MCP enables dynamic tool updates (no redeploy)"),s("li",null,"Code execution provides efficiency (batch ops)")],-1)])]),_:1})]),_:1},16)}}};export{w as default};

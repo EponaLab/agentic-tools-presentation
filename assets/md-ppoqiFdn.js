@@ -1,0 +1,10 @@
+import{_ as u}from"./slidev/VClick-CLxtJjPy.js";import{_ as d}from"./slidev/CodeBlockWrapper.vue_vue_type_script_setup_true_lang-Bg5yN0Dv.js";import{o as c,b as m,w as a,g as s,d as l,m as f,aa as e,v as g,x as _,C as t}from"./modules/vue-CZL5Nq5W.js";import{I as h}from"./slidev/default-B5u3aBTe.js";import{u as k,f as v}from"./slidev/context-zdLQ8pyR.js";import"./index-B7fjZg8M.js";import"./modules/shiki-CkktAddD.js";import"./slidev/VClicks-BWnzIZAQ.js";import"./modules/unplugin-icons-DFQ_D2YA.js";const W={__name:"slides.md__slidev_28",setup(b){const{$clicksContext:o,$frontmatter:r}=k();return o.setup(),(w,n)=>{const i=d,p=u;return c(),m(h,g(_(t(v)(t(r),27))),{default:a(()=>[n[2]||(n[2]=s("h1",null,"Graceful Degradation",-1)),n[3]||(n[3]=s("p",null,[s("strong",null,"Good handling:")],-1)),l(i,f({},{ranges:[]}),{default:a(()=>[...n[0]||(n[0]=[s("pre",{class:"shiki shiki-themes vitesse-dark vitesse-light slidev-code",style:{"--shiki-dark":"#dbd7caee","--shiki-light":"#393a34","--shiki-dark-bg":"#121212","--shiki-light-bg":"#ffffff"}},[s("code",{class:"language-text"},[s("span",{class:"line"},[s("span",null,"Agent: [calls weather_tool]")]),e(`
+`),s("span",{class:"line"},[s("span",null,"Tool: ERROR: API timeout (recoverable)")]),e(`
+`),s("span",{class:"line"},[s("span")]),e(`
+`),s("span",{class:"line"},[s("span",null,"Agent: [recognizes error type, switches strategy]")]),e(`
+`),s("span",{class:"line"},[s("span",null,'Agent: [calls web_search("London weather today")]')]),e(`
+`),s("span",{class:"line"},[s("span",null,"Web: Returns BBC Weather snippets")]),e(`
+`),s("span",{class:"line"},[s("span")]),e(`
+`),s("span",{class:"line"},[s("span",null,'Agent: "The weather API is down, but according to ')]),e(`
+`),s("span",{class:"line"},[s("span",null,"       BBC Weather, London is currently 15°C and ")]),e(`
+`),s("span",{class:"line"},[s("span",null,'       partly cloudy"')])])],-1)])]),_:1},16),l(p,null,{default:a(()=>[...n[1]||(n[1]=[s("p",null,[s("strong",null,"Result delivered despite failure"),e(" ✅")],-1)])]),_:1})]),_:1},16)}}};export{W as default};
