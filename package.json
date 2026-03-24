@@ -1,0 +1,14 @@
+{
+  "name": "agentic-tools-presentation",
+  "version": "1.0.0",
+  "description": "Tools and Skills for Agentic AI - Context Engineering Perspective",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build --base /agentic-tools-presentation/",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.49.0",
+    "@slidev/theme-default": "latest"
+  }
+}
